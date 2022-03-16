@@ -12,12 +12,28 @@
 ### Variables
 
 - [typings](../wiki/Exports#typings)
+- [wrappers](../wiki/Exports#wrappers)
 
 ## Variables
 
 ### typings
 
 • **typings**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `deezer` | `__module` |
+| `soundcloud` | `__module` |
+| `spotify` | `__module` |
+| `youtube` | `__module` |
+
+___
+
+### wrappers
+
+• **wrappers**: `Object`
 
 #### Type declaration
 
