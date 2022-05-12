@@ -4,6 +4,7 @@
 
 ### Classes
 
+- [Base](../wiki/Base)
 - [Deezer](../wiki/Deezer)
 - [SoundCloud](../wiki/SoundCloud)
 - [Spotify](../wiki/Spotify)
@@ -71,7 +72,6 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `Base` | typeof `Base` |
 | `deezer` | `__module` |
 | `soundcloud` | `__module` |
 | `spotify` | `__module` |
