@@ -71,6 +71,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
+| `Base` | typeof `Base` |
 | `deezer` | `__module` |
 | `soundcloud` | `__module` |
 | `spotify` | `__module` |
